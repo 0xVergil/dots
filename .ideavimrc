@@ -1,0 +1,6 @@
+" Map Ctrl+C to copy in normal/visual mode
+nmap <C-c> "+y
+vmap <C-c> "+y
+
+" use sys clipboard by default
+set clipboard+=unnamedplus
